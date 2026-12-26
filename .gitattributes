@@ -1,0 +1,12 @@
+# OpenRKN Gateway targets OpenWrt/Linux; keep text files on LF line endings.
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.gz binary
+*.apk binary
+*.ipk binary

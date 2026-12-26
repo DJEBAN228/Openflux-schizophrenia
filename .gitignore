@@ -1,0 +1,10 @@
+dist/
+*.ipk
+*.apk
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.cache/
+coverage/
+node_modules/
